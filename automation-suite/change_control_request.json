@@ -1,0 +1,12 @@
+{
+    "status": "APPROVED",
+    "test_type": "REGRESSION",
+    "results": {
+        "id": 1,
+        "serviceName": "Payment-Gateway",
+        "inspectionStatus": "PASSED",
+        "timestamp": "2026-04-23T20:14:22.620514",
+        "metadata": null
+    },
+    "engineer": "Yineiry Alarcon"
+}
